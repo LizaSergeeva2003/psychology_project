@@ -1,0 +1,50 @@
+.progress-bar-wrap.large {
+  height: 12px;
+  margin: 1rem 0;
+}
+
+.results-list {
+  list-style: none;
+}
+
+.results-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.cert-section {
+  margin-top: 1.5rem;
+}
+
+.certificate {
+  text-align: center;
+  padding: 2rem;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, #f8f4ef, #eef6f1);
+}
+
+.cert-title {
+  font-size: 1.5rem;
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+.cert-course {
+  font-size: 1.1rem;
+  margin: 1rem 0;
+}
+
+.cert-number {
+  font-family: monospace;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+.cert-date {
+  color: var(--text-muted);
+}

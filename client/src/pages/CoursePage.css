@@ -1,0 +1,39 @@
+.info-list {
+  list-style: none;
+  margin-bottom: 1.5rem;
+}
+
+.info-list li {
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.program-list {
+  margin-left: 1.25rem;
+}
+
+.program-list li {
+  margin-bottom: 0.75rem;
+}
+
+.lesson-count {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.course-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.course-card h2 {
+  font-size: 1.25rem;
+  margin: 0.75rem 0;
+}
+
+.course-card .meta {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}

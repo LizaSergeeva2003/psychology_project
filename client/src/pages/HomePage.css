@@ -1,0 +1,16 @@
+.hero h1 {
+  font-size: 2.5rem;
+  color: var(--accent-dark);
+}
+
+.hero-sub {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  max-width: 640px;
+  margin-bottom: 1.5rem;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+}
